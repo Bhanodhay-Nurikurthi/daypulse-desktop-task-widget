@@ -1,0 +1,23 @@
+# Local data, SQLite databases, and private sync credentials
+data/
+*.db
+*.db-wal
+*.db-shm
+*.ico
+.env
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE / OS metadata
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
